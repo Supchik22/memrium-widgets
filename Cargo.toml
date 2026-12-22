@@ -10,6 +10,9 @@ repository = "https://github.com/Supchik22/memrium-widgets"
 [dependencies]
 chebrium = { git = "https://github.com/Supchik22/chebrium" }
 libc = "0.2"
+plumule = { git = "https://github.com/Supchik22/memrium-web" }
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
 
 [[bin]]
 name = "memrium_widget_disk"
